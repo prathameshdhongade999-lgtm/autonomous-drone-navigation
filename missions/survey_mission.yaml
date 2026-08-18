@@ -1,0 +1,20 @@
+# Example declarative waypoint mission. Coordinates are placeholder
+# values (relative to a simulated home position) -- swap in real
+# GPS coordinates for an actual survey area.
+mission_name: survey_mission
+waypoints:
+  - lat: 47.6584
+    lon: 9.4879
+    alt: 15.0
+  - lat: 47.6588
+    lon: 9.4882
+    alt: 15.0
+  - lat: 47.6591
+    lon: 9.4879
+    alt: 15.0
+  - lat: 47.6588
+    lon: 9.4875
+    alt: 15.0
+  - lat: 47.6584
+    lon: 9.4879
+    alt: 15.0   # return to start
